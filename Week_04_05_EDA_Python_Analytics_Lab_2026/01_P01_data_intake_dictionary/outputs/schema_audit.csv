@@ -1,0 +1,14 @@
+Column,Data Type,Missing Values
+order_id,str,0
+order_date,str,0
+region,str,2
+category,str,0
+product,str,0
+channel,str,0
+quantity,float64,3
+unit_price,float64,0
+discount,float64,2
+sales,float64,0
+profit,float64,0
+delivery_days,int64,0
+customer_satisfaction,float64,0
